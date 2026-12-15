@@ -187,6 +187,12 @@
     "primary": "S'inscrire",
     "secondary": "En savoir plus"
   },
+  "blogPopup": {
+    "badge": "NOUVEAU SUR LE BLOGUE",
+    "read": "Lire l'article",
+    "allPosts": "Voir tous les articles",
+    "close": "Fermer"
+  },
   "summitPopup": {
     "badge": "2E ÉDITION ANNUELLE",
     "title": "Sommet d'Ottawa sur l'IA responsable 2026",

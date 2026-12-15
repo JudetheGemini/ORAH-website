@@ -207,6 +207,12 @@
     "primary": "Register Now",
     "secondary": "Learn More"
   },
+  "blogPopup": {
+    "badge": "NEW ON THE BLOG",
+    "read": "Read the Story",
+    "allPosts": "View All Posts",
+    "close": "Close"
+  },
   "summitPopup": {
     "badge": "2ND ANNUAL",
     "title": "Ottawa Responsible AI Summit 2026",
