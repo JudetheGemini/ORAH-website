@@ -9,7 +9,6 @@ import MissionVision from "@/components/mission-and_vision"
 import ContactForm from "@/components/contact-form"
 import InitiativesSlider from "@/components/initiatives-slider"
 import StatsBlock from "@/components/stats-block"
-import SummitPromoPopup from "@/components/summit-promo-popup"
 
 export default function Home() {
   const t = useTranslations("home")
@@ -17,8 +16,6 @@ export default function Home() {
 
   return (
     <>
-      <SummitPromoPopup />
-
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img src="/newHero.jpg" alt="ORAH community gathering" className="w-full h-full object-cover" />
